@@ -1,6 +1,10 @@
 name: Deploy Mad Libs web app to GitHub Pages
 
 on:
+  pull_request:
+    paths:
+      - "web/**"
+      - ".github/workflows/deploy-pages.yml"
   push:
     branches: [main]
     paths:
@@ -44,6 +48,7 @@ jobs:
           path: release/wwwroot
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
