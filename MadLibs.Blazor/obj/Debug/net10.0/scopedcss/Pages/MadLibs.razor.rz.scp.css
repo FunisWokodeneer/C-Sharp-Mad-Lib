@@ -1,0 +1,90 @@
+.madlib-container[b-k3y5g2xyq2] {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+}
+
+.prompt-step[b-k3y5g2xyq2] {
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.prompt-step h2[b-k3y5g2xyq2] {
+    color: #495057;
+    margin-bottom: 1rem;
+}
+
+.prompt-step p[b-k3y5g2xyq2] {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.prompt-step input[b-k3y5g2xyq2] {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+}
+
+.prompt-step button[b-k3y5g2xyq2] {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.prompt-step button:disabled[b-k3y5g2xyq2] {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+.prompt-step button:hover:not(:disabled)[b-k3y5g2xyq2] {
+    background-color: #0b5ed7;
+}
+
+.result-step[b-k3y5g2xyq2] {
+    background: #fff;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.result-step h2[b-k3y5g2xyq2] {
+    color: #495057;
+    margin-bottom: 1.5rem;
+}
+
+.result-step p[b-k3y5g2xyq2] {
+    color: #212529;
+    margin-bottom: 0.75rem;
+    white-space: pre-line;
+}
+
+.result-step button[b-k3y5g2xyq2] {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.result-step button:hover[b-k3y5g2xyq2] {
+    background-color: #157347;
+}

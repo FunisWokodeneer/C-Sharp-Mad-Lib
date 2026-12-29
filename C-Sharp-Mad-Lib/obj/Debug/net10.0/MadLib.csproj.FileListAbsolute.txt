@@ -1,0 +1,30 @@
+/workspaces/C-Sharp-Mad-Lib/bin/Debug/net10.0/MadLib
+/workspaces/C-Sharp-Mad-Lib/bin/Debug/net10.0/MadLib.deps.json
+/workspaces/C-Sharp-Mad-Lib/bin/Debug/net10.0/MadLib.runtimeconfig.json
+/workspaces/C-Sharp-Mad-Lib/bin/Debug/net10.0/MadLib.dll
+/workspaces/C-Sharp-Mad-Lib/bin/Debug/net10.0/MadLib.pdb
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.AssemblyInfoInputs.cache
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.AssemblyInfo.cs
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.csproj.CoreCompileInputs.cache
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.sourcelink.json
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.dll
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/refint/MadLib.dll
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.pdb
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/MadLib.genruntimeconfig.cache
+/workspaces/C-Sharp-Mad-Lib/obj/Debug/net10.0/ref/MadLib.dll
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\bin\Debug\net10.0\MadLib.exe
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\bin\Debug\net10.0\MadLib.deps.json
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\bin\Debug\net10.0\MadLib.runtimeconfig.json
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\bin\Debug\net10.0\MadLib.dll
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\bin\Debug\net10.0\MadLib.pdb
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.AssemblyInfoInputs.cache
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.AssemblyInfo.cs
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.csproj.CoreCompileInputs.cache
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.sourcelink.json
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.dll
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\refint\MadLib.dll
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.pdb
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.genruntimeconfig.cache
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\ref\MadLib.dll
