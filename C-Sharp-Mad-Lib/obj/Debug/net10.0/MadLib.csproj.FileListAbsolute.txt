@@ -13,3 +13,4 @@ C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\refint\M
 C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.pdb
 C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.genruntimeconfig.cache
 C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\ref\MadLib.dll
+C:\Users\Joshua\Downloads\C# Mad Libs\C-Sharp-Mad-Lib\obj\Debug\net10.0\MadLib.csproj.Up2Date

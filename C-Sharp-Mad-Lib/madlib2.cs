@@ -7,6 +7,8 @@ namespace SandboxProject
     {
             public static void Main()
         {
+            // Dictionary that maps a key (like "1", "2") to the type of word we want (like "food", "noun")
+            // We'll replace each value with the user's actual input as we go
             var prompts = new Dictionary<string, string>
             {
                 { "1", "food" },
@@ -28,13 +30,17 @@ namespace SandboxProject
                 { "17", "verb" }
             };
 
+            // Loop through each prompt, ask the user for a word of that type, and save their answer
             foreach (KeyValuePair<string, string> prompt in prompts)
             {
-                Console.WriteLine($"Please enter a {prompt.Key}.");
-                Console.ReadLine();
+                // prompt.Value is the word type (e.g. "food"), prompt.Key is the dictionary key (e.g. "1")
+                Console.WriteLine($"Please enter a {prompt.Value}.");
+                // Store the user's typed input back into the dictionary under the same key
+                prompts[prompt.Key] = Console.ReadLine();
             }
 
             Console.WriteLine("Here is your Mad Lib Recipe:");
+            // Now prompts["1"], prompts["2"], etc. hold the user's actual words instead of the category names
                         Console.WriteLine($"Breakfast {prompts["1"]}:");
                         Console.WriteLine($"You will need: \n 1 {prompts["2"]} tortilla. \n 2 eggs. \n 1/2 {prompts["3"]}.");
                         Console.WriteLine($"1/4 {prompts["4"]} shredded cheese. \n 1 tsp {prompts["5"]} or {prompts["6"]}.");
