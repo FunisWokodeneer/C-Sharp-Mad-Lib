@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "MadLibs.Blazor",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-ZGACPz84S+ygDdnSc7kvXFVJzLjottyE0UJD3eduB3g=",
+    "hash": "sha256-2E9kKhJvYkhPJr5n4lrQi6N1T6CA7QiMIyiwQ3bAI+E=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.6ilbvndvcf.js"
@@ -1242,16 +1242,16 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "MadLibs.Blazor.wasm",
-        "name": "MadLibs.Blazor.qwzz9hpbfq.wasm",
-        "hash": "sha256-in1xD2n308gwXPiYZ792BZPqvVymqXlh3K48b/5iKio=",
+        "name": "MadLibs.Blazor.ba05cf084a.wasm",
+        "hash": "sha256-TUdrSeVjIu6vaUypi9MxhnogG/3S1TAoRcjWW4FvAtM=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "MadLibs.Blazor.pdb",
-        "name": "MadLibs.Blazor.hb0uzgsdzu.pdb",
-        "hash": "sha256-HaAqRw6EDQh542KkKTy1VbS4ryeAiDGC+aj4xQevHZM=",
+        "name": "MadLibs.Blazor.ibzwrctrmp.pdb",
+        "hash": "sha256-zrXq/Rq/L1NLH/LnQwdTb5WWYT6VzjKPig3Ewnib1NM=",
         "cache": "force-cache"
       }
     ],

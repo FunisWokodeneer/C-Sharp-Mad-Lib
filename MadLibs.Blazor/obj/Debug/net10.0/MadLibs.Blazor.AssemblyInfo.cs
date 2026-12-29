@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6aa83f1ed9a3374d6ec17e49b490834d763ca3ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e9ae94a4ac080eb3c41acf52d9454f346f7e4be")]
 [assembly: System.Reflection.AssemblyProductAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
