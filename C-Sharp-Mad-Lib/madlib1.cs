@@ -4,7 +4,7 @@ namespace SandboxProject
 {
   class MadLib1
   {
-    static void Main()
+      public static void Main()
     {
       //Fill in the mad lib!
       Console.WriteLine("It's Time for Mad Libs!");
