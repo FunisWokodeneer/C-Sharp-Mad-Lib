@@ -1,0 +1,90 @@
+.madlib-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+}
+
+.prompt-step {
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.prompt-step h2 {
+    color: #495057;
+    margin-bottom: 1rem;
+}
+
+.prompt-step p {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.prompt-step input {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+}
+
+.prompt-step button {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.prompt-step button:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+.prompt-step button:hover:not(:disabled) {
+    background-color: #0b5ed7;
+}
+
+.result-step {
+    background: #fff;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.result-step h2 {
+    color: #495057;
+    margin-bottom: 1.5rem;
+}
+
+.result-step p {
+    color: #212529;
+    margin-bottom: 0.75rem;
+    white-space: pre-line;
+}
+
+.result-step button {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.result-step button:hover {
+    background-color: #157347;
+}
