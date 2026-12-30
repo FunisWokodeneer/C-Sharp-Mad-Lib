@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73d7af50fee4a403ca11a2ffb5eaf946a0621d12")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dca4e6a876bdcfc15d280238e25f26b888712ccb")]
 [assembly: System.Reflection.AssemblyProductAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MadLibs.Blazor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

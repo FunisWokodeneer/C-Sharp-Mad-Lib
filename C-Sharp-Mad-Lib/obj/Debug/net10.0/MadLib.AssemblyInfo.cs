@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MadLib")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+434c334e5fab739ee8afc1fc2a51dff33f4ca0e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dca4e6a876bdcfc15d280238e25f26b888712ccb")]
 [assembly: System.Reflection.AssemblyProductAttribute("MadLib")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MadLib")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
