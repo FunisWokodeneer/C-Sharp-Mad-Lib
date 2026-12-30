@@ -1,7 +1,7 @@
 ﻿using System;
 using SandboxProject;
 
-namespace MadLib
+namespace SandboxProject
 {
     public static class ChoiceError
     {

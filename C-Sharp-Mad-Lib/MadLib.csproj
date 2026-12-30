@@ -2,8 +2,8 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
-    <RootNamespace>MadLib</RootNamespace>
-    <StartupObject>MadLib.Program</StartupObject>
+    <RootNamespace>SandboxProject</RootNamespace>
+    <StartupObject>SandboxProject.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Compile Remove="web\**\*.cs" />
