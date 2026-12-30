@@ -51,6 +51,20 @@ namespace SandboxProject
                         Console.WriteLine($"3. Mash the {prompts["3"]} with a {prompts["13"]}. \n 4. Warm the tortilla in a {prompts["14"]} or briefly in a {prompts["15"]} to make it {prompts["16"]} and pliable.");
                         Console.WriteLine($"5. Spread the scrambled eggs, {prompts["3"]} and cheese onto the tortilla, roll it up, and {prompts["17"]}.");
             Console.ReadLine();
+            Console.WriteLine("Do you want to continue with another Mad Lib, or exit? c/E");
+            string continueML = Console.ReadLine();
+            if (continueML.ToLower() == "c")
+            {
+                Program.Main();
+            }
+            else if (continueML.ToUpper() == "E")
+            {
+                return;
+            }
+            else
+            {
+                return;
+            }
         }
     }
 }

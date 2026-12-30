@@ -42,6 +42,20 @@ namespace SandboxProject
                 $" Cell-phone users think nothing of talking at the same time they are {prompts["9"]} their cars. This can be {prompts["10"]} dangerous, especially when they take their {prompts["11"]} off the rode as they {prompts["12"]}."+
                 $" Pedestrian phoners are also a/an {prompts["13"]} hazard. Preoccupied with their conversations, they can easily ignore a red {prompts["14"]} and step in front of oncoming {prompts["15"]}, causing all kinds of {prompts["16"]} accidents and {prompts["17"]} pileups.");
             Console.ReadLine();
+            Console.WriteLine("Do you want to continue with another Mad Lib, or exit? c/E");
+            string continueML = Console.ReadLine();
+            if (continueML.ToLower() == "c")
+            {
+                Program.Main();
+            }
+            else if (continueML.ToUpper() == "E")
+            {
+                return;
+            }
+            else
+            {
+                return;
+            }
         }
     }
 }

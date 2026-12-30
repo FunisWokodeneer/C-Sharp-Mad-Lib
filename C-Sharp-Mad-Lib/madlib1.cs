@@ -92,6 +92,21 @@ namespace SandboxProject
       Console.WriteLine(madLib);
       Console.ResetColor();
       Console.ReadLine();  // Keep the console window open so you can read the story
+
+      Console.WriteLine("Do you want to continue with another Mad Lib, or exit? c/E");
+            string continueML = Console.ReadLine();
+            if (continueML.ToLower() == "c")
+            {
+                Program.Main();
+            }
+            else if (continueML.ToUpper() == "E")
+            {
+                return;
+            }
+            else
+            {
+                return;
+            }
     }
   }
 }
