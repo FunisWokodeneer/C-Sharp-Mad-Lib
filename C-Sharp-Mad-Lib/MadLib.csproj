@@ -5,7 +5,4 @@
     <RootNamespace>SandboxProject</RootNamespace>
     <StartupObject>SandboxProject.Program</StartupObject>
   </PropertyGroup>
-  <ItemGroup>
-    <Compile Remove="web\**\*.cs" />
-  </ItemGroup>
 </Project>
