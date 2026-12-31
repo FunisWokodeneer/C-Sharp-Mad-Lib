@@ -1,55 +1,35 @@
 # C# Mad Libs
 
-C# Mad Libs is a Windows console word game built while learning C#. Enter words in response to prompts, then see them used in a silly story.
+C# Mad Libs is a project that I was working on that I made while learning C# to have fun and to learn some stuff that I will need to know later for coding games.
 
-## Download and play
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/021b3942-52f2-4760-b3c4-56307a0de26a" />
 
-**[Download C# Mad Libs for Windows (x64)](https://github.com/FunisWokodeneer/C-Sharp-Game-Central/releases/download/console-app-3/GameCentral-MadLibs-win-x64.zip)**
 
-The downloadable Windows x64 build is published through the **C# Game Central** releases repository.
+## Run it
 
-1. Download the ZIP from the link above.
-2. Extract the ZIP.
-3. Open the extracted folder in Windows Terminal or Command Prompt.
-4. Run `MadLib.exe`.
+1. Download NOT from this repo, or the GitHub Pages. Go straight to:
+https://github.com/FunisWokodeneer/C-Sharp-Game-Central/releases and download the LATEST release.
 
-This release is self-contained; a separate .NET installation is not required.
+2. When prompted, type the **GAME NUMBER** of C# Mad Libs into the Console App.
 
-[View all C# Game Central releases](https://github.com/FunisWokodeneer/C-Sharp-Game-Central/releases).
+3. Start playing and enjoy!
 
-## What's included
+## How it works
+In this C# Mad Lib project, creating lines with different colors was tedious but fun, and you can see what the Console printed verses what you input so that you know what words you inputed and not get confused. When prompted, just input the word or phrases that you want into the console, and the console will arrange them into that Mad Lib's premade story! Hope you enjoy!
 
-- **Console game:** the C# console project, with three playable Mad Lib stories.
-- **Learning notes:** explanations of C# concepts and fixes made while building the project.
+## Built with
+[Visual Studio](https://visualstudio.microsoft.com/), C#
 
-This repository is console-only. The experimental browser version and its deployment files have been removed and are no longer supported.
+## AI use
 
-The `madlib4.cs` file is currently an empty starter stub and is not a playable story.
+The following are lists of what files were created with AI, and what was created with HELP of AI.
 
-## Run the source code
+### Created with AI
+- AI-ASSISTANCE.md
+- LEARNING_NOTES.md [for personal C# learning notes]
+- [REMOVED] Blazor files for website so that I could host this project on GitHub Pages
 
-Requirements: the .NET 10 SDK.
-
-From the repository root:
-
-```sh
-cd C-Sharp-Mad-Lib
-dotnet run
-```
-
-## Project structure
-
-- `C-Sharp-Mad-Lib/` — console app source, learning notes, and AI-assistance disclosure.
-- `madlib4.cs` — unfinished starter file.
-
-## AI assistance
-
-AI tools assisted with parts of this project. The original console project was written by the repository owner with GitHub Copilot assistance. ChatGPT previously generated an experimental browser version that has since been removed. See [AI-ASSISTANCE.md](C-Sharp-Mad-Lib/AI-ASSISTANCE.md) for the detailed contribution record.
-
-## Screenshot
-
-A screenshot of the game should be added here before final Voyage submission. Capture the actual running console game, save it in the repository (for example, `docs/screenshot.png`), and link it here.
-
----
-
-Made by Joshua Yang.
+### Created with HELP of AI
+- madlib3.cs [Dictionary and List usage; didn't know this until I made this file]
+- madlib4.cs [Code errors that I didn't know how to fix]
+- A bunch of conflicting merges and pushes... I don't know Git that well.
