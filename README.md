@@ -48,7 +48,9 @@ AI tools assisted with parts of this project. The original console project was w
 
 ## Screenshot
 
-A screenshot of the game should be added here before final Voyage submission. Capture the actual running console game, save it in the repository (for example, `docs/screenshot.png`), and link it here.
+Here is C# Mad Libs running in the Windows console:
+
+![C# Mad Libs running in Windows Terminal](docs/screenshot.jpg)
 
 ---
 
