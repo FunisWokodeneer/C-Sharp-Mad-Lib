@@ -1,4 +1,0 @@
-C:\Users\Joshua\Downloads\C# Mad Libs\MadLibs.Blazor\publish\wwwroot\index.html
-C:\Users\Joshua\Downloads\C# Mad Libs\MadLibs.Blazor\publish\MadLibs.Blazor.runtimeconfig.json
-C:\Users\Joshua\Downloads\C# Mad Libs\MadLibs.Blazor\publish\dotnet.js
-C:\Users\Joshua\Downloads\C# Mad Libs\MadLibs.Blazor\publish\web.config
