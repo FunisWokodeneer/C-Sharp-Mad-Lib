@@ -1,0 +1,20 @@
+name: Notify Game Central of source updates
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify C# Game Central
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.GAME_CENTRAL_DISPATCH_TOKEN }}
+          repository: FunisWokodeneer/C-Sharp-Game-Central
+          event-type: submodule-updated
+          client-payload: '{"repository":"FunisWokodeneer/C-Sharp-Mad-Lib","ref":"${{ github.sha }}"}'
