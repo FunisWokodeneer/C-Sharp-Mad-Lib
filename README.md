@@ -7,7 +7,7 @@ C# Mad Libs is a project that I was working on that I made while learning C# to 
 
 ## Run it
 
-1. Download NOT from this repo, or the GitHub Pages. Go straight to:
+1. Download NOT from this repo, or the GitHub Pages (Pages removed and doesn't work anymore - deprecated). Go straight to:
 https://github.com/FunisWokodeneer/C-Sharp-Game-Central/releases and download the LATEST release.
 
 2. When prompted, type the **GAME NUMBER** of C# Mad Libs into the Console App.
